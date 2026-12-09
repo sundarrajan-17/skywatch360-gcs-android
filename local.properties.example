@@ -1,0 +1,11 @@
+# Copy to local.properties (never commit it). Backslashes and colons must be escaped.
+sdk.dir=C\:\\Users\\<you>\\AppData\\Local\\Android\\Sdk
+
+# Optional: Google Maps Elevation API key for terrain assessment
+#skywatch.elevationApiKey=
+
+# Optional: release signing (or use SKYWATCH_KEYSTORE* environment variables)
+#skywatch.keystore=C\:\\keys\\skywatch-release.jks
+#skywatch.keystorePassword=
+#skywatch.keyAlias=skywatch
+#skywatch.keyPassword=

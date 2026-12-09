@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GCS links (RTSP/HTTP test video, LAN camera endpoints) are typically cleartext on an
+     isolated network. Restrict this for deployments that only use TLS endpoints. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

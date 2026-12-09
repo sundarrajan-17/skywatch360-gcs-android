@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SkyWatch360" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/sw_background</item>
+        <item name="android:statusBarColor">@color/sw_background</item>
+        <item name="android:navigationBarColor">@color/sw_background</item>
+    </style>
+    <color name="sw_background">#FF070B14</color>
+    <color name="sw_accent">#FF9BF00B</color>
+</resources>

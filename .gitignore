@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+*.iml
+captures/
+__pycache__/
+*.pyc
+sim_events.*
+
+# Not part of the Android source upload
+Skywatch360GCS/
+aqtinstall.log
+.kotlin/
